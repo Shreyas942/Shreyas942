@@ -1,8 +1,14 @@
-&#x20;\<h1 align="center">SHREYAS PATIL\</h1>
+<h1 align="center">SHREYAS PATIL</h1>
 
-\<p align="center">   \<strong>Computer Science Engineer | Developer | Lifelong Learner\</strong> \</p>
+<p align="center">
+  <strong>Computer Science Engineer | Developer | Lifelong Learner</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/B.Tech-CSE%20Student-9CA3AF?style=for-the-badge&labelColor=161616](https://img.shields.io/badge/B.Tech-CSE%20Student-9CA3AF?style=for-the-badge\&labelColor=161616)" alt="B.Tech CSE Student" />   \<img src="[https://img.shields.io/badge/Focus-Software%20Development-9CA3AF?style=for-the-badge&labelColor=161616](https://img.shields.io/badge/Focus-Software%20Development-9CA3AF?style=for-the-badge\&labelColor=161616)" alt="Software Development" />   \<img src="[https://img.shields.io/badge/Learning-Every%20Day-9CA3AF?style=for-the-badge&labelColor=161616](https://img.shields.io/badge/Learning-Every%20Day-9CA3AF?style=for-the-badge\&labelColor=161616)" alt="Learning Every Day" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-CSE%20Student-9CA3AF?style=for-the-badge&labelColor=161616" alt="B.Tech CSE Student" />
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-9CA3AF?style=for-the-badge&labelColor=161616" alt="Software Development" />
+  <img src="https://img.shields.io/badge/Learning-Every%20Day-9CA3AF?style=for-the-badge&labelColor=161616" alt="Learning Every Day" />
+</p>
 
 ---
 
