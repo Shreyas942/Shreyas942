@@ -1,16 +1,16 @@
-<h1 align="center">SHREYAS PATIL</h1>
 
-<p align="center">
-  <strong>Computer Science Engineer | Developer | Lifelong Learner</strong>
+<h2>SHREYAS PATIL</h2>
+
+<p>
+  <sub>Computer Science Engineer | Developer | Lifelong Learner</sub>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech-CSE%20Student-9CA3AF?style=for-the-badge&labelColor=161616" alt="B.Tech CSE Student" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-9CA3AF?style=for-the-badge&labelColor=161616" alt="Software Development" />
-  <img src="https://img.shields.io/badge/Learning-Every%20Day-9CA3AF?style=for-the-badge&labelColor=161616" alt="Learning Every Day" />
+<p>
+  <img src="https://img.shields.io/badge/B.Tech_CSE-2D2D2D?style=flat" />
+  <img src="https://img.shields.io/badge/Java-2D2D2D?style=flat" />
+  <img src="https://img.shields.io/badge/Developer-2D2D2D?style=flat" />
 </p>
 
----
 
 ### 👨‍💻 About Me
 
